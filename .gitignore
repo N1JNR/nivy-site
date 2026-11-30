@@ -1,0 +1,10 @@
+# configurações locais do editor/Claude
+.claude/
+
+# páginas usadas só para escolher a logo
+logo-opcoes.html
+logo-8-variacoes.html
+
+node_modules/
+.DS_Store
+Thumbs.db
